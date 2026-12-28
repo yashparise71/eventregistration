@@ -1,0 +1,42 @@
+2026-12-28 16:45:00,987 [INFO] Starting Event Registration System
+2026-12-28 16:45:00,999 [INFO] Created event EV101 with capacity 2
+2026-12-28 16:45:01,003 [INFO] Register P101 -> EV101 (confirmed)
+2026-12-28 16:45:01,005 [INFO] Register P101 -> EV101 (rejected)
+2026-12-28 16:45:01,010 [INFO] Check-in P101 -> EV101 (checked_in)
+2026-12-28 16:45:01,010 [INFO] Register P9 -> UNKNOWN-999 (error)
+2026-12-28 16:45:01,019 [INFO] Application exited by user
+2026-12-28 16:55:50,757 [INFO] Starting Event Registration System
+2026-12-28 16:56:30,273 [INFO] Created event E101 with capacity 50
+2026-12-28 16:57:44,449 [INFO] Application closed via EOF/interrupt
+2026-12-28 16:57:47,556 [INFO] Starting Event Registration System
+2026-12-28 16:58:11,000 [INFO] Application closed via EOF/interrupt
+2026-12-28 16:58:15,900 [INFO] Starting Event Registration System
+2026-12-28 16:58:58,166 [INFO] Check-in 2020 -> 0101 (error)
+2026-12-28 17:00:15,796 [INFO] Application closed via EOF/interrupt
+2026-12-28 17:00:17,843 [INFO] Starting Event Registration System
+2026-12-28 17:01:03,395 [INFO] Register P01 -> E101 (confirmed)
+2026-12-28 17:01:32,700 [INFO] Register p02 -> E101 (confirmed)
+2026-12-28 17:02:02,566 [INFO] Register P03 -> E101 (confirmed)
+2026-12-28 17:02:55,437 [INFO] Check-in P01 , p02 ,P03 -> E101 (rejected)
+2026-12-28 17:03:37,222 [INFO] Check-in P03 -> E101 (checked_in)
+2026-12-28 17:04:36,054 [INFO] Application closed via EOF/interrupt
+2026-12-28 17:04:43,161 [INFO] Starting Event Registration System
+2026-12-28 17:05:21,503 [INFO] Created event Q101 with capacity 10
+2026-12-28 17:05:36,645 [INFO] Application closed via EOF/interrupt
+2026-12-28 17:05:46,189 [INFO] Starting Event Registration System
+2026-12-28 17:13:48,278 [INFO] Starting Event Registration System
+2026-12-28 17:16:17,760 [INFO] Starting Event Registration System
+2026-12-28 17:17:38,746 [INFO] Created event A101 with capacity 10
+2026-12-28 17:17:52,525 [INFO] Application closed via EOF/interrupt
+2026-12-28 17:18:01,057 [INFO] Starting Event Registration System
+2026-12-28 17:18:17,567 [WARNING] Event creation rejected: Event ID A101 already exists
+2026-12-28 17:18:47,836 [INFO] Register 01 -> A101 (confirmed)
+2026-12-28 17:19:34,426 [INFO] Check-in 01 -> A101 (checked_in)
+2026-12-28 17:20:15,534 [INFO] Application exited by user
+2026-12-28 17:20:22,582 [INFO] Starting Event Registration System
+2026-12-28 17:20:35,311 [INFO] Cancel 01 -> A101 (cancelled)
+2026-12-28 17:21:51,756 [INFO] Delete event Q101 (ok)
+2026-12-29 00:35:38,331 [INFO] Starting Event Registration System
+2026-12-29 00:35:54,337 [INFO] Application closed via EOF/interrupt
+2026-12-29 00:37:42,529 [INFO] Starting Event Registration System
+2026-12-29 00:37:47,124 [INFO] Application closed via EOF/interrupt

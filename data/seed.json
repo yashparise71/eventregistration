@@ -1,0 +1,20 @@
+{
+  "events": [
+    {"event_id": "EV201", "title": "Fictional Python Workshop", "capacity": 20},
+    {"event_id": "EV202", "title": "Fictional Robotics Meet", "capacity": 2},
+    {"event_id": "EV203", "title": "Fictional Data Seminar", "capacity": 30}
+  ],
+  "participants": [
+    {"participant_id": "P201", "name": "Alice Example"},
+    {"participant_id": "P202", "name": "Bob Example"},
+    {"participant_id": "P203", "name": "Charlie Example"}
+  ],
+  "registrations": [
+    {"event_id": "EV201", "participant_id": "P201", "name": "Alice Example"},
+    {"event_id": "EV201", "participant_id": "P202", "name": "Bob Example"},
+    {"event_id": "EV202", "participant_id": "P203", "name": "Charlie Example"}
+  ],
+  "checkins": [
+    {"event_id": "EV201", "participant_id": "P201"}
+  ]
+}
